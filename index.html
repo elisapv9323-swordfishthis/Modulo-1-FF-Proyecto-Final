@@ -64,56 +64,37 @@
         </section>
 
         <!-- Featured -->
-
-        <section class="featured-grid">
+        
+        <section class="featured-container">
 
             <h2>Featured</h2>
 
-            <!-- Tarjeta principal izquierda (ocupa 2 filas en Grid) -->
-            <article class="feature-card feature-card--large">
-                <div class="feature-card__info">
-                <h2>Título Principal Destacado</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                <a href="#" class="feature-card__link">Explorar sección &rarr;</a>
-                </div>
-            </article>
+            <div class="featured-grid grids-container">
 
-            <!-- Tarjeta derecha superior (ocupa 2 columnas de la mitad derecha) -->
-            <article class="feature-card feature-card--wide">
-                <div class="feature-card__info">
-                <h2>Título Secundario Destacado</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae libero.</p>
-                <a href="#" class="feature-card__link">Ver detalles &rarr;</a>
-                </div>
-            </article>
-
-            <!-- Tarjeta derecha inferior 1 (categoría pequeña) -->
-            <article class="feature-card feature-card--compact feature-card1">
-                <a href="#" class="feature-card__overlay-link">
-                <div class="feature-card__header">
-                    <div class="feature-card__icon">
-                        <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        
-                        >
-                        <path d="M18 4a3 3 0 0 1 2 5.235v8.765a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-8.764a3 3 0 0 1 1.824 -5.231h12.176v-.005" />
-                        </svg>
+                <!-- 2 filas en Grid y 2 col-->
+                <article class="feature-card feature-card--large">
+                    <div class="feature-card__info">
+                        <h2>Pastelería Personalizada</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a href="#" class="feature-card__link">Explorar sección &rarr;</a>
                     </div>
-                    <h3>Panadería</h3>
-                </div>
-                </a>
-            </article>
+                </article>
 
-            <!-- Tarjeta derecha inferior 2 (categoría pequeña) -->
-            <article class="feature-card feature-card--compact feature-card2">
-                <a href="#" class="feature-card__overlay-link">
-                <div class="feature-card__header">
-                    <div class="feature-card__icon">
-                        <svg
+                <!-- 2 cols de la mitad derecha -->
+                <article class="feature-card feature-card--wide">
+                    <div class="feature-card__info">
+                        <h2>Endulzamos tu Fecha Especial</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae libero.</p>
+                        <a href="#" class="feature-card__link">Ver detalles &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta derecha inferior 1 -->
+                <article class="feature-card feature-card--compact feature-card1">
+                    <a href="#" class="feature-card__overlay-link">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <svg
                             xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 24 24"
                             fill="none"
@@ -121,21 +102,43 @@
                             stroke-linejoin="round"
                             
                             >
-                            <path d="M3 20h18v-8a3 3 0 0 0 -3 -3h-12a3 3 0 0 0 -3 3v8" />
-                            <path d="M3 14.803c.312 .135 .654 .204 1 .197a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1c.35 .007 .692 -.062 1 -.197" />
-                            <path d="M12 4l1.465 1.638a2 2 0 1 1 -3.015 .099l1.55 -1.737" />
+                            <path d="M18 4a3 3 0 0 1 2 5.235v8.765a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-8.764a3 3 0 0 1 1.824 -5.231h12.176v-.005" />
                             </svg>
-                                                </div>
-                    <h3>Repostería</h3>
-                </div>
-                </a>
-            </article>
+                        </div>
+                        <h3>Panadería</h3>
+                    </div>
+                    </a>
+                </article>
 
-        </section>
+                <!-- Tarjeta derecha inferior 2 -->
+                <article class="feature-card feature-card--compact feature-card2">
+                    <a href="#" class="feature-card__overlay-link">
+                        <div class="feature-card__header">
+                            <div class="feature-card__icon">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    
+                                    >
+                                    <path d="M3 20h18v-8a3 3 0 0 0 -3 -3h-12a3 3 0 0 0 -3 3v8" />
+                                    <path d="M3 14.803c.312 .135 .654 .204 1 .197a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1c.35 .007 .692 -.062 1 -.197" />
+                                    <path d="M12 4l1.465 1.638a2 2 0 1 1 -3.015 .099l1.55 -1.737" />
+                                </svg>
+                            </div>
+                            <h3>Repostería</h3>
+                        </div>
+                    </a>
+                </article>
 
+            </div>
+
+    </section>
         <!-- Servicios -->
 
-        <section class="services-bar">
+        <section class="services-bar grids-container">
 
             <h2>Servicios</h2>
 
@@ -160,7 +163,7 @@
                     </div>
                     <div class="service-item__info">
                         <h2>Servicio a Domicilio</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur.</p>
                     </div>
                 </div>
 
@@ -189,7 +192,7 @@
                     </div>
                     <div class="service-item__info">
                         <h2>Promos de Cumpleaños</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur.</p>
                     </div>
                 </div>
 
@@ -211,7 +214,7 @@
                     </div>
                     <div class="service-item__info">
                         <h2>Servicio de Apartado</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur.</p>
                     </div>
                 </div>
 
@@ -231,7 +234,7 @@
                     </div>
                     <div class="service-item__info">
                         <h2>Agenda de Pedidos</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing</p>
+                        <p>Lorem ipsum dolor sit amet consectetur.</p>
                     </div>
                 </div>
             </div>
@@ -239,7 +242,7 @@
 
         <!-- Recomendations -->
 
-        <section class="recomendations-cont">
+        <section class="recomendations-cont grids-container">
 
             <h2>Recomendaciones</h2>
 
@@ -289,7 +292,7 @@
         
     </main>
 
-    <footer class="footer-container">
+    <footer class="footer-container grids-container">
 
         <section class="footer-container__grid">
 
@@ -299,11 +302,10 @@
                 <h3>Categorías</h3>
                 <nav class="footer__nav">
                     <ul>
-                        <li><a href="">Cocina</a></li>
-                        <li><a href="">Oficina</a></li>
-                        <li><a href="">Jardín</a></li>
-                        <li><a href="">Cochera</a></li>
-                        <li><a href="">Dormitorios</a></li>
+                        <li><a href="">Cupcakes</a></li>
+                        <li><a href="">Pastelería</a></li>
+                        <li><a href="">Repostería Fina</a></li>
+                        <li><a href="">Panadería</a></li>
                     </ul>
                 </nav>
 
@@ -332,7 +334,7 @@
                     <ul>
                         <li><a href="">Preguntas Frecuentes</a></li>
                         <li><a href="">Ayuda en Línea</a></li>
-                        <li><a href="">Confianza y Seguridad</a></li> 
+                        <li><a href="">Apartado de Eventos</a></li> 
                     </ul>
                 </nav>
 
@@ -341,15 +343,10 @@
         </section>
 
         <section class="footer-info">
-            <h2>Todos los derechos reservados. Tienda de Muebles.</h2>
+            <h2>Todos los derechos reservados. Cupcake Shop 2026.</h2>
         </section>
         
     </footer>
-
-    
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 
 </body>
 </html>
