@@ -1,0 +1,153 @@
+/* HEADER */
+
+.header-container,
+.navbar {
+    padding: 1.5rem 3.5rem;
+}
+
+.header-container {
+    width: 100%;
+    text-align: center;
+    background-color: var(--bg-warm);
+
+}
+
+.header-title {
+    color: var(--text-main);
+    font-size: 3rem;
+}
+
+.header-subtitle,
+.header-title__span {
+    color: var(--accent-coral);
+}
+
+.header-subtitle {
+    font-family: var(--font-body);
+    font-weight: 600;
+    letter-spacing: 0.3rem;
+}
+
+
+
+/* HERO */
+
+.hero-container {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.2)),
+        url("/img/principal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1000000;
+    height: 30rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-title {
+    color: var(--text-on-accent);
+    font-weight: 200;
+    font-size: 6rem;
+    padding: 2rem;
+    line-height: 6.2rem;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-on-accent);
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* ANIMACIONES HERO */
+
+.hero-title {
+    animation: fadeInUp 0.8s ease both;
+}
+
+.hero-subtitle {
+    animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FOOTER */
+
+.footer-container {
+    background-color: var(--accent-coral);
+}
+
+.footer-container__grid {
+    text-align: center;
+    padding: 4rem 5rem;
+}
+
+.footer-container__column {
+    margin-bottom: 2.5rem;
+}
+
+.footer-container__column h3 {
+    padding-bottom: 0.5rem;
+}
+
+.footer-container__column h3, a {
+    color: var(--text-on-accent);
+}
+
+.footer__nav ul li {
+    list-style: none;
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-weight: 400;
+}
+
+.footer__nav a {
+    text-decoration: none;
+}
+
+.footer__nav a:hover {
+    cursor: pointer;
+    color: var(--text-main);
+}
+
+.footer-info {
+    background-color: var(--text-main);
+    width: 100%;
+    padding: 1.5rem 3rem;
+}
+
+.footer-info h2 {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    color: var(--text-on-accent);
+    font-weight: 200;
+    text-align: center;
+}
+
+
+
+

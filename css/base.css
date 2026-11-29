@@ -1,0 +1,81 @@
+/* =========================================
+   1. RESET Y BASE
+   ========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  background-color: var(--bg-page);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-display);
+    line-height: 3.5rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+h3 {
+    font-weight: 100;
+}
+
+p {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    line-height: 2rem;
+}
+
+.section-container--wide {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 3rem 0;
+}
+
+.section-container--grid {
+    margin-top: 1.5rem;
+    width: 90%;
+}
+
+.hero-container,
+.promo-card__img {
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.feature-card__icon,
+.service-item__icon {
+    background-color: var(--bg-page);
+    border: 1px solid var(--accent-coral);
+    height: 4rem;
+    width: 4rem;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+

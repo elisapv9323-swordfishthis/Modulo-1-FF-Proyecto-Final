@@ -1,0 +1,216 @@
+/* NAV BAR */
+
+.navbar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: var(--accent-coral);
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    
+    
+}
+
+.navbar__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    margin-left: auto;
+    margin-right: 2rem;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 0.8rem;
+    cursor: pointer;
+}
+
+/* Las 3 líneas de la hamburguesa */
+.navbar__hamburger,
+.navbar__hamburger::before,
+.navbar__hamburger::after {
+    content: "";
+    display: block;
+    width: 2rem;
+    height: 0.2rem;
+    background-color: var(--text-on-accent);
+    border-radius: 0.2rem;
+    transition:
+        transform 0.25s ease,
+        opacity 0.25s ease;
+}
+
+.navbar__hamburger {
+    position: relative;
+}
+
+.navbar__hamburger::before,
+.navbar__hamburger::after {
+    position: absolute;
+    left: 0;
+}
+
+.navbar__hamburger::before {
+    top: -0.6rem;
+}
+
+.navbar__hamburger::after {
+    top: 0.6rem;
+}
+
+
+/* Animación a "X" cuando el menú está abierto */
+.navbar.is-open .navbar__hamburger {
+    background-color: transparent;
+}
+
+.navbar.is-open .navbar__hamburger::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.navbar.is-open .navbar__hamburger::after {
+    top: 0;
+    transform: rotate(-45deg);
+}
+
+
+.navbar__links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 1.2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    /* cerrado */
+
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-2rem);
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.3s ease,
+        transform 0.5s ease,
+        visibility 0s linear 0.5s;
+}
+
+/*MENU ABIERTO*/
+
+.navbar.is-open .navbar__links {
+    max-height: 50rem;
+
+    margin-top: 1.5rem;
+    padding: 2rem 2.5rem 2.5rem;
+
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.3s ease,
+        transform 0.5s ease,
+        visibility 0s linear 0s;
+
+}
+
+.navbar__links li {
+    width: 100%;
+}
+
+.navbar__links a {
+    display: block;
+    width: 100%;
+    padding: 0.8rem 1.2rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-on-accent);
+    transition: background-color 0.2s ease;
+    border-radius: 3rem;
+}
+
+.navbar.is-open .navbar__links a {
+    font-weight: 600;
+}
+
+.navbar.is-open .navbar__links a:hover {
+    color: var(--accent-coral-dark);
+    background-color: var(--bg-page);
+}
+
+/* ANIMACION */
+
+@keyframes miAnimacion {
+    from {
+        opacity: 0;
+        transform: translateY(-2rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* NAVBAR - TABLET Y DESKTOP */
+
+@media (min-width: 768px) {
+
+    .navbar {
+        flex-direction: row;
+    }
+
+    .navbar .navbar__toggle {
+        display: none;
+    }
+
+    .navbar__links,
+    .navbar.is-open .navbar__links {
+        display: flex;
+        flex: 1;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        max-height: none;
+        height: auto;
+
+        margin: 0;
+        gap: 0;
+
+        opacity: 1;
+        visibility: visible;
+        overflow: visible;
+        transform: none;
+
+        transition: none;
+    }
+
+    .navbar__links li {
+        width: auto;
+    }
+
+    .navbar__links a {
+        display: block;
+        width: auto;
+        padding: 0.6rem 1.4rem;
+        color: var(--text-on-accent);
+        font-weight: 400;
+    }
+
+    .navbar__links a:hover {
+        color: var(--text-on-accent);
+        background-color: var(--accent-coral-dark);
+    }
+}

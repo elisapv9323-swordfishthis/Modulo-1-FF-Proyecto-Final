@@ -1,0 +1,24 @@
+:root {
+  /* Fondos */
+  --bg-page: #ffffff;
+  --bg-warm: #fff2e4;
+  --bg-soft-gray: #e9e9e9;
+
+  /* Acentos */
+  --accent-coral: #f06b88;
+  --accent-coral-dark: #e75284;
+  --accent-coral-light: #ffabc7;
+
+
+  /* Textos y bordes */
+  --text-main: #1e1b18;
+  --text-body: #5c534e;
+  --text-muted: #8a807a;
+  --text-on-accent: #ffffff;
+  --border-soft-gray: #a0a0a0;
+  --border-subtle: #ece4dc;
+
+  --font-display: "Yeseva One", serif;
+  --font-body: "Inter", sans-serif;
+
+}

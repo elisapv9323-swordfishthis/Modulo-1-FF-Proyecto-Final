@@ -1,0 +1,142 @@
+/* RECS */
+
+.recomendations-cont {
+    background-color: var(--bg-warm);
+    padding-top: 4rem;
+}
+
+.recomendations-grid {
+    margin-top: 3rem !important;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    
+}
+
+.rec-item {
+    min-width: 0;
+    border-radius: 1rem;
+    min-height: 20rem;
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    background-color: var(--bg-page);
+    
+}
+
+.rec-item .rec-item__img {
+    background-size: cover;
+    border-radius: 1rem 1rem 0 0;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background-image: none;
+}
+
+.rec-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+
+.rec-item1 .rec-item__img {
+    background-image: url(/img/rec1.jpg);
+}
+
+.rec-item2 .rec-item__img {
+    background-image: url(/img/rec2.jpg);
+}
+
+.rec-item3 .rec-item__img {
+    background-image: url(/img/principal.jpg);
+}
+
+.rec-item4 .rec-item__img {
+    background-image: url(/img/rec3.jpg);
+}
+
+.rec-item5 .rec-item__img {
+    background-image: url(/img/rec4.jpg);
+}
+
+.rec-item__info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.rec-item__info h2 {
+    font-size: 2rem;
+    line-height: 2.3rem;
+    padding-bottom: 0.8rem;
+    color: var(--text-main);
+}
+
+.rec-item--wide {
+    grid-column: 1 / -1;
+}
+
+/* TRANSICIONES RECOMMENDATIONS */
+
+.rec-item {
+    overflow: hidden;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.rec-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+
+.rec-item1 .rec-item__img::before {
+    background-image: url("/img/rec1.jpg");
+}
+
+.rec-item2 .rec-item__img::before {
+    background-image: url("/img/rec2.jpg");
+}
+
+.rec-item3 .rec-item__img::before {
+    background-image: url("/img/principal.jpg");
+}
+
+.rec-item4 .rec-item__img::before {
+    background-image: url("/img/rec3.jpg");
+}
+
+.rec-item5 .rec-item__img::before {
+    background-image: url("/img/rec4.jpg");
+}
+
+.rec-item__img::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transform: scale(1);
+    transition: transform 0.8s cubic-bezier(0.2, 0.6, 0.3, 1);
+}
+
+.rec-item:hover .rec-item__img::before {
+    transform: scale(1.06);
+}
+
+.rec-item__info h2 {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.rec-item:hover .rec-item__info h2 {
+    color: var(--accent-coral-dark);
+    transform: translateY(-3px);
+}
